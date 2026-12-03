@@ -1,16 +1,20 @@
 # ict-week-lab
 
 ## About Me
-My name is [Zarish Shahid] I am a student interested in Bachelor Of CyberSecurity
+My name is [Zarish Shahid] I am a university student currently studying in the first semester.
 
-## My Course
-This repository is created for my ICT week course. I am learning GitHub, repositories, branches, commits, and pull requests.
+## About My Course
+I am studying Information and Communication Technology (ICT).
 
-## My Goal
-My goal is to improve my technical and collaboration skills.
+## My Learning Goals
+Learn about information technology.
 
-## Topics I Am Learning
-- Virtulization
-- Cloud computing
-- Version control
-- Collaboration
+Understand GitHub and version control.
+
+Improve my computer skills.
+
+Learn how to work with repositories and branches.
+
+## About This Repository
+This repository is created as part of my ICT Week Lab assignment. It contains my practical work and learning activities using GitHub.
+
